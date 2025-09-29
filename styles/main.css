@@ -1,0 +1,135 @@
+@charset "utf-8";
+/* CSS Document */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* :root{
+  --variable: #349834;
+  --plateforme: ordi;
+  color: var(--variable);
+} */
+
+header {
+  display: flex;
+  position: sticky;
+  background-color: #002768;
+  color: white;
+  padding: 5px;
+
+  /* text-decoration: none; */
+}
+header a {
+  text-decoration: none;
+  color: white;
+}
+/* .inline > * {
+  display: inline-block;
+} */
+header div {
+  /* padding: 5px; */
+
+  margin: 5px;
+}
+#menu-nom {
+  margin: 0 auto;
+}
+#nom-siteweb {
+  font-size: 26px;
+  font-weight: bold;
+}
+#nom-siteweb + div {
+  font-size: 12px;
+}
+nav {
+  /* position: relative;
+  top: 50%; */
+  display: grid;
+  place-items: center;
+  margin: 0 auto;
+}
+#page-selectioner {
+  text-decoration: underline;
+}
+
+header li {
+  display: inline-flex;
+  padding: 5px;
+}
+
+footer {
+  background-color: #cae9fa;
+  /*   position: initial;
+  bottom: 0;
+  right: 0; */
+  width: 100%;
+  /* display: inline-flex; */
+  /* column-count: 3; */
+}
+footer > div {
+  display: flex;
+  justify-content: center;
+}
+
+footer > div > div {
+  border: 3px solid #73ad21;
+  display: inline-block;
+  padding: 10px;
+  /* margin: 0 auto; */
+}
+footer > div > div > div {
+  color: blue;
+  font-size: larger;
+  margin: 5px;
+}
+#Copyright {
+  text-align: center;
+}
+
+button {
+  background-color: #39b54a;
+  /* font-weight: bold; */
+  font-weight: 500;
+  color: white;
+  border-radius: 25px;
+  padding: 12px 24px;
+}
+button :hover {
+  transform: translateY(-5px);
+}
+.inline {
+  display: grid;
+  place-items: center;
+}
+.inline > * > * {
+  display: inline-block;
+}
+
+.rectagle-lien {
+  width: 350px;
+  /* height: 600px; */
+  margin: 20px;
+  padding: 0px;
+  /* box-shadow: 5px 5px 7px black ; */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  display: inline-block;
+}
+.rectagle-lien > img {
+  width: 350px;
+  height: 200px;
+  border-radius: 16px;
+}
+.rectagle-lien :hover {
+  transform: translate(-5px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 100);
+}
+.rectagle-lien > p,
+button,
+h2 {
+  margin: 20px;
+}
+.rectagle-lien > button {
+  margin-top: 0px;
+}

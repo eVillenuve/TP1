@@ -4,15 +4,18 @@
 <head>
   <meta charset="UTF-8" lang="fr" />
   <title>Bienvenue sur Cuisine MOMO</title>
-  <link rel="stylesheet" href="../css/cuisineStyle.css">
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/accueil.css">
 </head>
 
 <body>
   <header>
-    <div class="menu-nom">
-      <div>Cuisine</div> <sub>Cégep Montmorency</sub>
+
+    <div id="menu-nom">
+      <div id="nom-siteweb">Cuisine MOMO</div>
+      <div>Cégep Montmorency</div>
     </div>
-    <nav class="menu-lien">
+    <nav id="menu-lien">
       <ul>
         <li id="page-selectioner"><a href="index.html">Accueil</a></li>
         <li><a href="recettes.html">Recettes</a></li>
@@ -21,54 +24,75 @@
       </ul>
 
     </nav>
+
   </header>
   <main>
-    <h1>Bienvenue sur Cuisine MOMO</h1>
-    <section>
+
+    <section class="inline">
       <div class="text-bloc-hero">
-        <p>
-          Cuisine MOMO est un projet du Cégep Montmorency pour découvrir la cuisine au quotidien :
-          des recettes accessibles, des techniques de base expliquées simplement, et un coup d’oeil
-          sur les produits de saison au Québec.
-        </p>
-        <div class="MessageFin-vert">Bon appétit!</div>
+
+        <div>
+          <h1>Bienvenue sur Cuisine MOMO</h1>
+          <p>
+            Cuisine MOMO est un projet du Cégep Montmorency pour découvrir la cuisine au quotidien :
+            des recettes accessibles, des techniques de base expliquées simplement, et un coup d’oeil
+            sur les produits de saison au Québec.
+          </p>
+          <div class="MessageFin-vert">Bon appétit!</div>
+        </div>
+        <img src="../image/hero-cooking.jpg" alt="Photo de cuisine moderne" width="50%">
+
+
+
+
       </div>
       <article>
-        <div>
+
+        <div class="rectagle-lien">
+          <img src="../image/recettes-vedettes.jpg" alt="Image recettes-vedettes" height="180" width="300">
           <h2>Recettes vedettes</h2>
-          Des classiques d’ici et d’ailleurs, testés par nos étudiant(e)s.
-          Découvrir
+          <p>Des classiques d’ici et d’ailleurs, testés par nos étudiant(e)s.</p>
+
+          <button>Découvrir</button>
         </div>
-        <div>
-          <h2>Techniques</h2>Couper, saisir, rôtir : maîtrisez l’essentiel sans équipement compliqué.
-          Apprendre
+        <div class="rectagle-lien">
+          <img src="../image/techniques.jpg" height="180" width="300" alt="Image techniques">
+          <h2>Techniques</h2>
+          <p>Couper, saisir, rôtir : maîtrisez l’essentiel sans équipement compliqué.</p>
+          <button>Apprendre</button>
         </div>
-        <div>
-          <h2>Saisonnier</h2>Quoi cuisiner selon le mois? Misez sur la fraîcheur locale.
-          Consulter
+        <div class="rectagle-lien">
+          <img src="../image/saisonnier.jpg" alt="Image : saisonnier" height="180" width="300">
+          <h2>Saisonnier</h2>
+          <p>Quoi cuisiner selon le mois? Misez sur la fraîcheur locale.</p>
+          <button>Consulter</button>
         </div>
       </article>
     </section>
   </main>
   <footer>
     <div>
-      <div>Cuisine MOMO</div>
-      Cégep Montmorency <br>
-      Laval Québec
+      <div>
+        <div>Cuisine MOMO</div>
+        Cégep Montmorency <br>
+        Laval Québec
+      </div>
+      <div>
+        <div>Contact</div>
+        Téléphone: <a href="tel:+">(450) 975-6100</a>
+        <br />
+        Couriel <a href="mailto:">info@cuisine-momo.ca</a>
+      </div>
+      <div>
+        <div>Liens rapides </div>
+        <ul>
+          <li>Recettes</li>
+          <li>Techniques</li>
+          <li>À propos</li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <div>Contact</div>
-      Téléphone: <a href="tel:+">(450) 975-6100</a>
-      Couriel <a href="mailto:">info@cuisine-momo.ca</a>
-    </div>
-    <div>
-      <div>Liens rapides </div>
-      <ul>
-        <li>Recettes</li>
-        <li>Techniques</li>
-        <li>À propos</li>
-      </ul>
-    </div>
+    <div id="Copyright">© 2025 Cuisine MOMO - Cégep Montmorency</div>
   </footer>
 </body>
 
